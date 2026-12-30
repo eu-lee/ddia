@@ -1,0 +1,8 @@
+*
+!baseline/
+baseline/*
+!baseline/main.py
+!baseline/requirements.txt
+!data/
+data/*
+!data/words_alpha.txt
